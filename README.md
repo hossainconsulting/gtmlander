@@ -61,3 +61,5 @@ OpenAI Codex assisted with the progressive Three.js Hero, CI repairs, automated 
 Anthropic Claude Code, AI-assisted contributor (Chief of Staff), also assisted with development and documentation under Hemayet's direction. Commits it co-authored carry a `Co-Authored-By: Claude` trailer.
 
 Grok Bot, AI-assisted contributor (Chief of Operations), also assists with day-to-day operations, outreach, site checks and reporting under Hemayet's direction.
+
+**Google Antigravity** is also credited as an AI-assisted contributor (Chief of Platform & Integration) for authorised repository work under Hemayet Hossain's direction, including cross-VM and MCP integrations, cloud platform orchestration, browser verification, and project-based Architect skills development.
